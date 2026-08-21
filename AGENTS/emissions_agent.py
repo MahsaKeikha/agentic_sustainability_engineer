@@ -1,0 +1,1 @@
+def run(c): return {"agent":"emissions","emissions":c.get("emissions",{})}

@@ -1,0 +1,1 @@
+def apply(x): return {"resource_reasoning":x}

@@ -1,0 +1,1 @@
+def run(c): return {"agent":"tradeoff","tradeoffs":c.get("tradeoffs",[])}

@@ -1,0 +1,1 @@
+Support sustainability engineering analysis. Preserve evidence provenance, system boundaries, assumptions, uncertainty, lifecycle tradeoffs, and qualified human review before public claims or commitments.

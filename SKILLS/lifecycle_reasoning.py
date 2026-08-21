@@ -1,0 +1,1 @@
+def apply(x): return {"lifecycle_reasoning":x}

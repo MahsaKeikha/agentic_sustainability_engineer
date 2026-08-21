@@ -1,0 +1,1 @@
+def run(c): return {"agent":"lifecycle","lifecycle":c.get("lifecycle",{})}
